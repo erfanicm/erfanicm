@@ -12,7 +12,7 @@ I created this GitHub account to publish my personal projects, share my code, do
 - Artificial Intelligence (AI)
 - Machine Learning
 - Data Science
-- Computer Science
+- Computer Science 
 
 ### 🎯 My Goals
 
